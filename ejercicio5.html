@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 5</title>
+
+    <script>
+        var cuenta=0;
+        function contador(){
+            cuenta++;
+            document.getElementById('contador').innerText= '$ '+ cuenta + '💸';
+        }
+    </script>
+    <style>
+        body{
+            text-align: center;
+            background-size: cover;
+            background-color: rgb(163, 155, 5);
+
+        }
+        header{
+            font-size: 70px;
+            font-weight: bold;
+            padding: auto;
+            color: white;
+            background-image: url(images/fondo);
+        }
+        h3{
+            font-size: 50px;
+            color: white;
+        }
+    </style>
+
+</head>
+<body>
+    <header>Ejercicio 5</header>
+    <h1>Bienvenido al Ejercicio 5</h1>
+    <h2>💸Cada click es una moneda más en tu cartera💸</h2>
+    <h3 id="contador">0💰</h3>
+
+    <input style="background-color: black; color: white; border-radius: 20%;" type="button" value="Haz click aquí" onclick="contador();">
+    <input style="background-color: black; color: white; border-radius: 20%;" type="button" value="Volver al Indice" onclick="location.href='index.html'">
+
+    
+</body>
+</html>

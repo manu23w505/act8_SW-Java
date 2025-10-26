@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 4</title>
+
+    <script>
+        function cambiarFondo(){
+            const secciones=document.querySelectorAll('section');
+            secciones.forEach((seccion) => {
+                seccion.style.backgroundColor='lightgreen';
+            });    
+        }
+    </script>
+
+    <style>
+        body{
+            text-align: center;
+            background-size: cover;
+            background-color: rgb(145, 4, 9);
+
+        }
+        header{
+            font-size: 70px;
+            font-weight: bold;
+            padding: auto;
+            color: white;
+            background-image: url(images/fondo);
+        }
+        section{
+            margin: 10px;
+            padding: 10px;
+            border: 2px solid black;
+            border-radius: 10px;
+            background-color: white;
+        }
+    </style>
+
+</head>
+<body>
+    <header>Ejercicio 4</header>
+
+    <h1>Bienvenido al Ejercicio 4</h1>
+
+    <section>👻 Primera sección </section>
+    <section>🦇 Segunda sección </section>
+    <section>👾 Tercera sección </section>
+
+    <br>
+    <input style="background-color: black; color: white; border-radius: 20%;" type="button" value="Cambiar Fondo" onclick="cambiarFondo();">
+    <input style="background-color: black; color: white; border-radius: 20%;" type="button" value="Volver al Indice" onclick="location.href='index.html'">
+    
+</body>
+</html>

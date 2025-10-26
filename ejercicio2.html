@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2</title>
+
+    <script>
+        function cambiarColor(){
+         const elementos=document.getElementsByClassName('notas');
+            for(var i=0; i<elementos.length; i++) {
+                elementos[i].style.color="green";             
+            }
+        }
+    </script>
+
+    <style>
+        body{
+            text-align: center;
+            background-size: cover;
+            background-color: rgb(167, 131, 89);
+        }
+        header{
+            font-size: 70px;
+            font-weight: bold;
+            padding: auto;
+            color: white;
+            background-image: url(images/fondo);
+        }
+        p.notas{
+            font-size: 20px;
+            color: white;
+        }
+
+    </style>
+
+</head>
+<body>
+    <header>Ejercicio 2</header>
+
+    <h1 id="texto" style="color: white;">Bienvenido al Ejercicio 2</h1>
+    <h2>Notas de buenas practicas en HTML</h2>
+    <p class="notas"> 🫡 Debes usar etiquetas semánticas </p>
+    <p class="notas"> 😄 Utiliza atributos alt en las imágenes </p>
+    <p class="notas"> 😸 Estructura tu HTML con encabezados adecuados </p>
+
+    <input style="background-color: black; color: white; border-radius: 20%;" type="button" value="Cambiar Color" onclick="cambiarColor();">
+    <input style="background-color: black; color: white; border-radius: 20%;" type="button" value="Volver al Indice" onclick="location.href='index.html'">
+    
+</body>
+</html>

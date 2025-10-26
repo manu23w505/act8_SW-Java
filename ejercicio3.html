@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 3</title>
+    <script>
+        function cambiar(){
+            const img=document.getElementById('imagen');
+            if(document.getElementById('btn').value=='Mostrar Imagen'){
+                img.style.display='block';
+                document.getElementById('btn').value='Ocultar Imagen';
+            }
+            else{
+                img.style.display='none';
+                document.getElementById('btn').value='Mostrar Imagen';
+            }
+        }
+    </script>
+    <style>
+        body{
+            text-align: center;
+            background-size: cover;
+            background-color: rgb(76, 46, 130);
+
+        }
+        header{
+            font-size: 70px;
+            font-weight: bold;
+            padding: auto;
+            color: white;
+            background-image: url(images/fondo);
+        }
+        img{
+            width: 400px;
+            height: auto;
+            display: none;
+        }
+    </style>
+
+</head>
+<body>
+    <header>Ejercicio 3</header>
+
+    <h1>Bienvenido al Ejercicio 3</h1>
+    <img style="margin: auto; display: block;" id="imagen" src="images/imagenParaCambiar.png" alt="Imagen de Halloween">
+    <br>
+    <input style="background-color: black; color: white; border-radius: 20%;" id="btn" type="button" value="Ocultar Imagen" onclick="cambiar();">
+    <input style="background-color: black; color: white; border-radius: 20%;" type="button" value="Volver al Indice" onclick="location.href='index.html'">
+
+    
+</body>
+</html>
